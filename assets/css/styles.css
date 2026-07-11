@@ -1,0 +1,41 @@
+:root{
+  --white: #ffffff;
+  --green: #1b7a4a;
+  --gold: #c9a45a;
+  --bg-image: url('assets/images/bg.jpg');
+  --base-font: 'Arial Nova', Arial, sans-serif;
+  --slab-font: 'Aptos Slab', serif;
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--base-font);color:#123;background:var(--white)}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+.site-header{background:linear-gradient(90deg,var(--white) 0%,rgba(255,255,255,0.95) 100%);border-bottom:1px solid rgba(0,0,0,0.05)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.75rem 0}
+.site-title{font-family:'Great Vibes', cursive; font-size:2.2rem;margin:0;color:var(--green)}
+.tagline{margin:0;font-size:0.9rem;color:var(--gold)}
+.main-nav a{margin-left:1rem;text-decoration:none;color:#333}
+.hero{background-image:var(--bg-image);background-size:cover;background-position:center;padding:5rem 0;color:var(--white)}
+.hero-inner{background:rgba(0,0,0,0.35);padding:2rem;border-radius:8px}
+.hero-title{font-family:var(--slab-font);font-size:2rem;margin:0 0 0.5rem;color:var(--white)}
+.hero-lead{margin:0 0 1rem}
+.btn{display:inline-block;padding:0.6rem 1rem;border-radius:6px;text-decoration:none}
+.primary{background:var(--green);color:var(--white)}
+.outline{border:2px solid var(--gold);color:var(--gold);background:transparent}
+.content{padding:2rem 0}
+.site-footer{background:var(--green);color:var(--white);padding:1rem 0;margin-top:2rem}
+.footer-inner{display:flex;justify-content:space-between;align-items:center}
+.social a{margin-right:0.5rem;display:inline-flex;align-items:center}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.photos img{width:100%;height:200px;object-fit:cover;border-radius:6px}
+
+/* Responsive tweaks */
+@media (max-width:700px){
+  .header-inner{flex-direction:column;align-items:flex-start}
+  .main-nav{margin-top:0.5rem}
+  .hero{padding:3rem 0}
+}
+
+/* Font-face placeholders: put your .woff2/.woff files into assets/fonts and update filenames */
+@font-face{font-family:'Aptos Slab';src:local('Aptos Slab');font-weight:700;font-style:normal;}
+@font-face{font-family:'Arial Nova';src:local('Arial Nova');font-weight:400;font-style:normal;}
