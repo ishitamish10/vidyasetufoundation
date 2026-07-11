@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Donate with Stripe — VidyaSetu Foundation</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <div class="container" style="padding:2rem">
+      <h2>Donate via Stripe Checkout</h2>
+      <p>This demo uses a small server endpoint to create a Checkout Session. Replace the publishable key in the script tag with your Stripe publishable key.</p>
+      <button id="checkout-button" class="btn primary">Donate ₹500</button>
+    </div>
+
+    <script>
+      document.getElementById('checkout-button').addEventListener('click', function(){
+        fetch('/create-checkout-session', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({amount:50000}) })
+          .then(function(res){ return res.json(); })
+          .then(function(data){ if(data.url) window.location = data.url; else alert('Checkout failed'); })
+          .catch(function(){ alert('Network error'); });
+      });
+    </script>
+  </body>
+</html>

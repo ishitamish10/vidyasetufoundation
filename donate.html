@@ -25,22 +25,32 @@
     </header>
 
     <main class="container">
-      <h2>Donate</h2>
-      <p>Thank you for supporting VidyaSetu. Below are sample options — replace the placeholders with your real links or payment details.</p>
+      <section class="content">
+        <div class="text-block">
+          <p class="eyebrow">Support our mission</p>
+          <h2 class="section-title">Your donation helps students stay in school and thrive.</h2>
+          <p>Every contribution supports scholarships, educational resources, and the mentorship programs that change lives.</p>
+        </div>
 
-      <section class="donate-options">
-        <h3>PayPal</h3>
-        <p>Add your PayPal hosted button ID to the link below. Replace <code>YOUR_BUTTON_ID</code> with your PayPal button id.</p>
-        <a class="btn primary" href="https://www.paypal.com/donate?hosted_button_id=YOUR_BUTTON_ID" target="_blank">Donate with PayPal</a>
+        <div class="grid grid-2 donate-grid">
+          <article class="card feature-card">
+            <h3>PayPal</h3>
+            <p>Add your PayPal hosted button ID to the link below. Replace <code>YOUR_BUTTON_ID</code> with your PayPal button ID.</p>
+            <a class="btn btn--primary btn--animated" href="https://www.paypal.com/donate?hosted_button_id=YOUR_BUTTON_ID" target="_blank">Donate with PayPal</a>
+          </article>
+          <article class="card feature-card">
+            <h3>UPI / QR</h3>
+            <p>Replace the placeholder QR image with your actual UPI code to let supporters donate directly from their mobile wallets.</p>
+            <img src="assets/images/upi-qr.svg" alt="UPI QR placeholder" class="card qr-card">
+          </article>
+        </div>
 
-        <h3>UPI / QR</h3>
-        <p>You can display a UPI QR code image here. Replace the placeholder with your QR.</p>
-        <img src="assets/images/upi-qr.svg" alt="UPI QR placeholder" style="max-width:220px;margin-top:0.5rem;border-radius:8px;border:1px solid #ddd">
-
-        <h3>Stripe</h3>
-        <p>To use Stripe Checkout, add your server-side integration. For now, add your payment link or replace this with a Checkout button.</p>
+        <article class="card feature-card">
+          <h3>Stripe Checkout</h3>
+          <p>Optionally use the Stripe example in `README_STRIPE.md` with a small server to take secure card donations.</p>
+          <a class="btn btn--outline btn--animated" href="donate_stripe.html">Stripe Demo</a>
+        </article>
       </section>
-
     </main>
 
     <footer class="site-footer">
