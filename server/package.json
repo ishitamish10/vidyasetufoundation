@@ -1,0 +1,13 @@
+{
+  "name": "vidyasetufoundation-stripe-server",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "stripe": "^12.11.0",
+    "cors": "^2.8.5"
+  }
+}
