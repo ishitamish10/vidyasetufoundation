@@ -1,49 +1,61 @@
-# VidyaSetu Foundation Website — Local Instructions
+# VidyaSetu Foundation — Website
 
-Files created:
-- index.html (home)
-- volunteer.html
-- donate.html
-- gallery.html
-- about.html
-- contact.html
-- assets/css/styles.css
-- assets/js/main.js
+A volunteer-powered NGO site: volunteers enroll to teach children future-ready
+tech skills (coding, AI, digital literacy). Static front-end + a small Node/Express
+backend that emails volunteer enrollments and newsletter signups.
 
-Colors and fonts
-- Colors are defined in `assets/css/styles.css` using CSS variables: `--white`, `--green`, `--gold`.
-- The requested fonts (`Aptos Slab` and `Arial Nova`) are referenced as `@font-face` placeholders in the same CSS file. To use them, put your font files into `assets/fonts/` and update the `@font-face` `src` to point to the `.woff2` files.
-- The main title uses a readable cursive font loaded from Google Fonts (`Great Vibes`). You can change it in the HTML head (`<link>` for Google Fonts) or replace with another font.
+## Pages
+- `index.html` — home (hero, impact, what we teach, how to volunteer, testimonial)
+- `about.html` — story, mission/vision/values, impact
+- `volunteer.html` — roles + **enrollment form** (emails submissions)
+- `donate.html` — donation tiers + payment options
+- `gallery.html` — photo grid
+- `contact.html` — info + contact form
 
-Background image
-- Default CSS variable is set to `assets/images/bg.jpg` in `assets/css/styles.css` (see `--bg-image`).
-- You can change the background image in two places:
-  - Edit the `data-bg` attribute on the `<body>` tag in any page (e.g. `data-bg="assets/images/your-bg.jpg"`) and `assets/js/main.js` will set the CSS variable at runtime.
-  - Or open `assets/css/styles.css` and change `--bg-image: url('assets/images/bg.jpg');` to the image path you prefer.
+## Run locally (with email sending)
+1. Install dependencies:
+   ```
+   npm install
+   ```
+2. Create your environment file and add SMTP credentials:
+   ```
+   copy .env.example .env      (Windows)   /   cp .env.example .env   (mac/Linux)
+   ```
+   Edit `.env`. For Gmail: turn on 2-Step Verification, create an **App Password**
+   at https://myaccount.google.com/apppasswords, and paste it as `SMTP_PASS`.
+3. Start the server:
+   ```
+   npm start
+   ```
+   Open http://localhost:3000
 
-Where to upload pictures
-- Put header/background images in: `assets/images/` (create if missing).
-- Put gallery images in: `assets/images/gallery/` (create if missing). The sample gallery expects files like `1.jpg`, `2.jpg`, `3.jpg`.
+Form submissions are emailed to the address in `MAIL_TO` (default
+`ishitamish10@gmail.com`). Until `.env` is configured, submissions are logged to
+the server console instead of emailed (nothing is lost).
 
-Social links
-- Edit links in `index.html` for WhatsApp (element `#whatsapp-link`) and Instagram (`#instagram-link`). Replace the placeholder phone number and handle with your real ones.
+> If port 3000 is busy, set another port: `PORT=5000 npm start` (Windows PowerShell:
+> `$env:PORT=5000; npm start`).
 
-Fonts installation (suggested)
-1. Create `assets/fonts/`
-2. Place `AptosSlab-Black.woff2` and `ArialNova-Regular.woff2` there
-3. Update the `@font-face` declarations in `assets/css/styles.css` to point to the files, for example:
+## Where email goes
+- Volunteer enrollment  → `POST /api/enroll`   → email "New Volunteer Enrollment"
+- Newsletter signup      → `POST /api/subscribe` → email "New Newsletter Subscription"
 
-   src: url('../fonts/AptosSlab-Black.woff2') format('woff2');
+Change the recipient in `.env` (`MAIL_TO`).
 
-Next steps
-- Review the pages locally by opening the HTML files in a browser.
-- If you'd like, I can add a simple build step, a live-reload dev server, or convert this into a small static site generator setup.
+## Images
+- Optimized photos live in `assets/images/photos/`.
+- To swap a photo, replace the file (any size works — the CSS crops with
+  `object-fit: cover`) or point the `<img src>` at your own file.
+- Gallery: edit the `<figure>` items in `gallery.html`.
 
-Donations
-- PayPal: edit `donate.html` and replace `YOUR_BUTTON_ID` in the PayPal link with your hosted button id. Example link:
+## Customise before going live
+- Payment details in `donate.html`: PayPal button ID, Stripe link, bank/UPI info,
+  and the UPI QR image at `assets/images/upi-qr.svg`.
+- Social links + phone/email in the footer and `contact.html`.
+- Colors and fonts: CSS variables at the top of `assets/css/styles.css`.
 
-  https://www.paypal.com/donate?hosted_button_id=YOUR_BUTTON_ID
-
-- UPI: replace `assets/images/upi-qr.svg` with your UPI QR image (recommended PNG or JPG) in `assets/images/` and update the path in `donate.html` if different.
-
-- Stripe: for Stripe Checkout you'll need a small server endpoint. If you want, I can add a minimal Stripe Checkout example (requires Stripe keys).
+## Deploying
+Any Node host works (Render, Railway, a VPS, etc.). Set the same environment
+variables in the host's dashboard. For a purely static host (Netlify/GitHub Pages)
+you'd instead point the forms at a service like Formspree — set each form's
+`data-endpoint` to the Formspree URL and no server is needed.
