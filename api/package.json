@@ -1,0 +1,11 @@
+{
+  "name": "vidyasetu-api",
+  "version": "1.0.0",
+  "description": "Azure Functions API for VidyaSetu — emails volunteer enrollments and newsletter signups.",
+  "engines": {
+    "node": "20.x"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.14"
+  }
+}

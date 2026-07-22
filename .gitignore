@@ -2,3 +2,8 @@ node_modules/
 .env
 npm-debug.log*
 .DS_Store
+
+# Azure Functions local settings (may contain secrets)
+api/local.settings.json
+bin
+obj

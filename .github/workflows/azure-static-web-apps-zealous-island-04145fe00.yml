@@ -28,9 +28,10 @@ jobs:
           action: "upload"
           ###### Repository/Build Configurations - These values can be configured to match your app requirements. ######
           # For more information regarding Static Web App workflow configurations, please visit: https://aka.ms/swaworkflowconfig
-          app_location: "/" # App source code path
-          api_location: "" # Api source code path - optional
-          output_location: "/" # Built app content directory - optional
+          app_location: "/" # App source code path (static HTML/CSS/JS)
+          api_location: "api" # Azure Functions API (email endpoints)
+          output_location: "" # Static content is pre-built; serve app_location as-is
+          skip_app_build: true # Plain static site — no framework build step
           ###### End of Repository/Build Configurations ######
 
   close_pull_request_job:
