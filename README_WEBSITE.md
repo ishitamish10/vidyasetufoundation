@@ -54,8 +54,30 @@ Change the recipient in `.env` (`MAIL_TO`).
 - Social links + phone/email in the footer and `contact.html`.
 - Colors and fonts: CSS variables at the top of `assets/css/styles.css`.
 
-## Deploying
-Any Node host works (Render, Railway, a VPS, etc.). Set the same environment
-variables in the host's dashboard. For a purely static host (Netlify/GitHub Pages)
-you'd instead point the forms at a service like Formspree — set each form's
-`data-endpoint` to the Formspree URL and no server is needed.
+## Deploying to Azure Static Web Apps (current setup)
+This repo deploys via GitHub Actions to Azure Static Web Apps (SWA). SWA serves the
+static pages and runs the email endpoints as **Azure Functions** in the `api/` folder
+(SWA does NOT run `server.js` — that's for local dev only).
+
+- Static files: served from the repo root (`app_location: "/"`, `skip_app_build: true`).
+- API: `api/` folder → Functions at `/api/enroll` and `/api/subscribe` (same URLs the
+  forms already use, so no front-end change is needed).
+- Node runtime for the API is pinned in `staticwebapp.config.json` (`node:20`).
+
+### Enable email on Azure (one-time)
+Add SMTP settings to the Static Web App's **Configuration → Application settings**
+(Azure portal), or via CLI:
+
+```
+az staticwebapp appsettings set -n <your-swa-name> --setting-names \
+  SMTP_HOST=smtp.gmail.com SMTP_PORT=465 SMTP_SECURE=true \
+  SMTP_USER=your-gmail@gmail.com SMTP_PASS=your-app-password \
+  MAIL_TO=ishitamish10@gmail.com
+```
+
+Until these are set, the deployed forms return a friendly "email not configured"
+message (nothing crashes). Push to `main` to trigger a deploy.
+
+### Alternative: other Node hosts
+`server.js` also runs the whole thing on any Node host (Render, Railway, a VPS).
+Set the same env vars there and use `npm start`.
