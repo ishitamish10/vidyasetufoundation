@@ -3,44 +3,121 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Gallery — VidyaSetu Foundation</title>
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <title>Gallery — Moments from Our Learning Hubs | VidyaSetu Foundation</title>
+    <meta name="description" content="See VidyaSetu Foundation in action — volunteer mentors teaching children coding, AI and digital skills across our community learning hubs." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f7a5c'/%3E%3Cpath d='M6 20 Q16 12 26 20' stroke='%23f4a825' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
   </head>
-  <body data-bg="assets/images/bg.jpg">
+  <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" href="index.html">
-          <h1 class="site-title">VidyaSetu Foundation</h1>
+        <a class="logo" href="index.html" aria-label="VidyaSetu Foundation home">
+          <svg class="logo-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="48" height="48" rx="12" fill="#1f7a5c"/>
+            <path d="M9 30 Q24 17 39 30" fill="none" stroke="#f4a825" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="14" y1="29" x2="14" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+            <line x1="24" y1="24" x2="24" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+            <line x1="34" y1="29" x2="34" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+            <path d="M24 12 l2.4 4.8 5.3 .8-3.8 3.7.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.8-3.7 5.3-.8z" fill="#ffffff"/>
+          </svg>
+          <span class="logo-text"><span class="site-title">VidyaSetu</span><span class="tagline">A Bridge to Education</span></span>
         </a>
-        <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="main-nav" aria-label="Primary">
           <a href="index.html">Home</a>
+          <a href="about.html">About</a>
           <a href="volunteer.html">Volunteer</a>
-          <a href="donate.html">Donate Now</a>
-          <a href="gallery.html">Gallery</a>
-          <a href="about.html">About Us</a>
-          <a href="contact.html">Contact Us</a>
+          <a href="gallery.html" class="is-active">Gallery</a>
+          <a href="contact.html">Contact</a>
+          <a href="donate.html" class="nav-cta">Donate</a>
         </nav>
       </div>
     </header>
 
-    <main class="container gallery-grid">
-      <h2>Gallery</h2>
-      <p>Upload pictures to <code>assets/images/gallery/</code> and they will appear here. Add images named 1.jpg, 2.jpg, etc., or update the markup below.</p>
-      <div class="photos">
-        <!-- Example: add images in assets/images/gallery/ and update filenames -->
-        <img src="assets/images/gallery/1.svg" alt="Gallery image 1">
-        <img src="assets/images/gallery/2.svg" alt="Gallery image 2">
-        <img src="assets/images/gallery/3.svg" alt="Gallery image 3">
-      </div>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="crumbs"><a href="index.html">Home</a> / Gallery</p>
+          <h1 class="reveal">Where curiosity meets code</h1>
+          <p class="reveal">Snapshots from our learning hubs — mentors and children building, laughing and discovering together.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="photos reveal">
+            <figure class="ph"><img src="assets/images/photos/coding-students.jpg" alt="Students working together on a coding project"><figcaption>First lines of code</figcaption></figure>
+            <figure class="ph"><img src="assets/images/photos/community-hands.jpg" alt="Children putting their hands together"><figcaption>Learning together</figcaption></figure>
+            <figure class="ph"><img src="assets/images/photos/mentor-portrait.jpg" alt="A volunteer mentor"><figcaption>Meet a mentor</figcaption></figure>
+            <figure class="ph"><img src="assets/images/photos/child-coins.jpg" alt="A child saving coins"><figcaption>Every contribution counts</figcaption></figure>
+            <figure class="ph"><img src="assets/images/photos/coding-students.jpg" alt="A hands-on laptop coding session"><figcaption>Weekend hub session</figcaption></figure>
+            <figure class="ph"><img src="assets/images/photos/community-hands.jpg" alt="A team of children collaborating"><figcaption>Teamwork &amp; belonging</figcaption></figure>
+          </div>
+          <div class="form-card reveal" style="margin-top:2rem;text-align:center">
+            <p style="margin:0;color:var(--muted)">📸 <strong>Add your own photos:</strong> drop image files into <span class="code-inline">assets/images/gallery/</span> and update the <span class="code-inline">&lt;img&gt;</span> sources above (e.g. <span class="code-inline">1.jpg</span>, <span class="code-inline">2.jpg</span>). They’ll appear in this grid automatically.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--cream" style="padding-top:0">
+        <div class="container" style="padding-top:72px">
+          <div class="cta-band reveal">
+            <h2>Want to be in the next photo?</h2>
+            <p>Join a session as a mentor, or help us fund the devices that make these moments possible.</p>
+            <div class="hero-actions">
+              <a class="btn accent lg" href="volunteer.html">Enroll as a Volunteer</a>
+              <a class="btn outline lg" href="donate.html">Donate</a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>© <span id="year-gal"></span> VidyaSetu Foundation</p>
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand footer">
+            <a class="logo" href="index.html" aria-label="VidyaSetu Foundation home">
+              <svg class="logo-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="48" height="48" rx="12" fill="#1f7a5c"/>
+                <path d="M9 30 Q24 17 39 30" fill="none" stroke="#f4a825" stroke-width="3.5" stroke-linecap="round"/>
+                <line x1="14" y1="29" x2="14" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+                <line x1="24" y1="24" x2="24" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+                <line x1="34" y1="29" x2="34" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+                <path d="M24 12 l2.4 4.8 5.3 .8-3.8 3.7.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.8-3.7 5.3-.8z" fill="#ffffff"/>
+              </svg>
+              <span class="logo-text"><span class="site-title">VidyaSetu</span></span>
+            </a>
+            <p>A bridge to future-ready tech skills for every child. Volunteer-powered nonprofit.</p>
+            <div class="social">
+              <a href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M20.5 3.5A11.9 11.9 0 0012 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7c1.7.9 3.6 1.4 5.6 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.9 9.9 0 01-1.5-5.3C2.2 6.5 6.6 2.1 12 2.1c2.6 0 5.1 1 7 2.9a9.8 9.8 0 012.9 7c0 5.4-4.4 9.8-9.9 9.8zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
+              <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#fff"/></svg></a>
+              <a href="mailto:info@vidyasetufoundation.org" aria-label="Email"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#fff" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></a>
+            </div>
+          </div>
+          <div class="footer">
+            <h5>Explore</h5>
+            <ul><li><a href="about.html">About Us</a></li><li><a href="volunteer.html">Volunteer</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+          </div>
+          <div class="footer">
+            <h5>Support</h5>
+            <ul><li><a href="donate.html">Donate</a></li><li><a href="donate.html">Monthly Giving</a></li><li><a href="contact.html">Corporate Partnership</a></li><li><a href="contact.html">FAQs</a></li></ul>
+          </div>
+          <div class="footer">
+            <h5>Stay in the loop</h5>
+            <p style="color:rgba(255,255,255,.6)">Stories from the field, straight to your inbox.</p>
+            <form class="footer-news" data-enroll data-email="ishitamish10@gmail.com" data-endpoint="/api/subscribe" data-subject="New Newsletter Subscription — VidyaSetu" data-intro="Someone subscribed to the VidyaSetu newsletter:" style="flex-wrap:wrap"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn accent" type="submit" aria-label="Subscribe">→</button><p class="form-status" hidden role="status" style="width:100%;font-size:.82rem;margin:.4rem 0 0;color:var(--accent)"></p></form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© <span data-year></span> VidyaSetu Foundation. All rights reserved.</p>
+          <p>Made with care for children everywhere.</p>
+        </div>
       </div>
     </footer>
-
     <script src="assets/js/main.js"></script>
   </body>
 </html>

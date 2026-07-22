@@ -3,52 +3,198 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Donate — VidyaSetu Foundation</title>
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <title>Donate — Fund a Child’s Tech Education | VidyaSetu Foundation</title>
+    <meta name="description" content="Your donation funds devices, connectivity and learning materials so volunteer mentors can teach children coding, AI and digital skills. Give once or monthly." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f7a5c'/%3E%3Cpath d='M6 20 Q16 12 26 20' stroke='%23f4a825' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
   </head>
-  <body data-bg="assets/images/bg.jpg">
+  <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" href="index.html">
-          <h1 class="site-title">VidyaSetu Foundation</h1>
+        <a class="logo" href="index.html" aria-label="VidyaSetu Foundation home">
+          <svg class="logo-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="48" height="48" rx="12" fill="#1f7a5c"/>
+            <path d="M9 30 Q24 17 39 30" fill="none" stroke="#f4a825" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="14" y1="29" x2="14" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+            <line x1="24" y1="24" x2="24" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+            <line x1="34" y1="29" x2="34" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+            <path d="M24 12 l2.4 4.8 5.3 .8-3.8 3.7.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.8-3.7 5.3-.8z" fill="#ffffff"/>
+          </svg>
+          <span class="logo-text"><span class="site-title">VidyaSetu</span><span class="tagline">A Bridge to Education</span></span>
         </a>
-        <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="main-nav" aria-label="Primary">
           <a href="index.html">Home</a>
+          <a href="about.html">About</a>
           <a href="volunteer.html">Volunteer</a>
-          <a href="donate.html">Donate Now</a>
           <a href="gallery.html">Gallery</a>
-          <a href="about.html">About Us</a>
-          <a href="contact.html">Contact Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="donate.html" class="nav-cta is-active">Donate</a>
         </nav>
       </div>
     </header>
 
-    <main class="container">
-      <h2>Donate</h2>
-      <p>Thank you for supporting VidyaSetu. Below are sample options — replace the placeholders with your real links or payment details.</p>
-
-      <section class="donate-options">
-        <h3>PayPal</h3>
-        <p>Add your PayPal hosted button ID to the link below. Replace <code>YOUR_BUTTON_ID</code> with your PayPal button id.</p>
-        <a class="btn primary" href="https://www.paypal.com/donate?hosted_button_id=YOUR_BUTTON_ID" target="_blank">Donate with PayPal</a>
-
-        <h3>UPI / QR</h3>
-        <p>You can display a UPI QR code image here. Replace the placeholder with your QR.</p>
-        <img src="assets/images/upi-qr.svg" alt="UPI QR placeholder" style="max-width:220px;margin-top:0.5rem;border-radius:8px;border:1px solid #ddd">
-
-        <h3>Stripe</h3>
-        <p>To use Stripe Checkout, add your server-side integration. For now, add your payment link or replace this with a Checkout button.</p>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="crumbs"><a href="index.html">Home</a> / Donate</p>
+          <h1 class="reveal">Fund the tools, we’ll bring the mentors</h1>
+          <p class="reveal">Our mentors give their time for free. Your gift covers the laptops, internet and learning kits that make their teaching possible.</p>
+        </div>
       </section>
 
+      <!-- Feature image -->
+      <section class="section" style="padding-bottom:0">
+        <div class="container">
+          <div class="frame reveal" style="max-width:840px;margin:0 auto;border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)">
+            <img src="assets/images/photos/child-coins.jpg" alt="A child joyfully saving coins" width="1200" height="800" style="width:100%;display:block">
+          </div>
+        </div>
+      </section>
+
+      <!-- Tiers -->
+      <section class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Your impact</span>
+            <h2>Choose an amount that feels right</h2>
+            <p>Every contribution is put to work directly in a child’s learning journey.</p>
+          </div>
+          <div class="tiers">
+            <div class="tier reveal">
+              <div class="amount">₹750<span>/one-time</span></div>
+              <div class="tier-name">A Learning Kit</div>
+              <p>Notebooks, headphones and a term of learning materials for one child.</p>
+              <a class="btn ghost block" href="#give">Give ₹750</a>
+            </div>
+            <div class="tier featured reveal">
+              <span class="flag">Most impactful</span>
+              <div class="amount">₹1,500<span>/month</span></div>
+              <div class="tier-name">Connectivity for a Child</div>
+              <p>A month of internet access so a child can keep learning between sessions.</p>
+              <a class="btn accent block" href="#give">Give ₹1,500</a>
+            </div>
+            <div class="tier reveal">
+              <div class="amount">₹12,000<span>/one-time</span></div>
+              <div class="tier-name">A Refurbished Laptop</div>
+              <p>Puts a device in a child’s hands — the single biggest barrier we remove.</p>
+              <a class="btn ghost block" href="#give">Give ₹12,000</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Payment methods -->
+      <section class="section section--cream" id="give">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">How to give</span>
+            <h2>Ways to donate</h2>
+            <p>Pick whichever is easiest for you. Donations are eligible for 80G tax exemption.</p>
+          </div>
+          <div class="pay-grid">
+            <div class="reveal">
+              <div class="pay-method">
+                <span class="pm-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="14" rx="3" stroke="currentColor" stroke-width="2"/><path d="M2 10h20" stroke="currentColor" stroke-width="2"/></svg></span>
+                <div>
+                  <h4>Card / Netbanking (Stripe)</h4>
+                  <p>Secure one-time or recurring payments by debit/credit card. Add your Stripe payment link to the button below.</p>
+                  <a class="btn primary" href="#" onclick="return false" aria-disabled="true">Donate by Card</a>
+                </div>
+              </div>
+              <div class="pay-method">
+                <span class="pm-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 12h16M4 12l4-4M4 12l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <div>
+                  <h4>PayPal (international)</h4>
+                  <p>Ideal for donors outside India. Replace <span class="code-inline">YOUR_BUTTON_ID</span> with your PayPal hosted button ID.</p>
+                  <a class="btn primary" href="https://www.paypal.com/donate?hosted_button_id=YOUR_BUTTON_ID" target="_blank" rel="noopener">Donate with PayPal</a>
+                </div>
+              </div>
+              <div class="pay-method">
+                <span class="pm-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 8h3v3H8zM13 8h3v3M8 13h3v3M14 14h2v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+                <div>
+                  <h4>Bank transfer</h4>
+                  <p>Account: <strong>VidyaSetu Foundation</strong> · A/C <strong>0000 0000 0000</strong> · IFSC <strong>XXXX0000000</strong>. Email us the reference for your receipt.</p>
+                </div>
+              </div>
+            </div>
+            <aside class="qr-card reveal">
+              <h3 style="font-size:1.2rem">Scan &amp; pay via UPI</h3>
+              <img src="assets/images/upi-qr.svg" alt="UPI QR code — replace with your own">
+              <p style="margin:0;color:var(--muted)">UPI ID: <strong>vidyasetu@upi</strong></p>
+              <p class="form-note" style="margin-top:.6rem">Replace this placeholder QR with your organisation’s UPI QR image at <span class="code-inline">assets/images/upi-qr.svg</span>.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust -->
+      <section class="section">
+        <div class="container">
+          <div class="grid grid-3">
+            <article class="card reveal"><div class="icon icon-emerald"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Secure &amp; transparent</h3><p>Every donation is receipted and reported. You’ll always know where your money went.</p></article>
+            <article class="card reveal"><div class="icon icon-saffron"><svg viewBox="0 0 24 24" fill="none"><path d="M6 4h12l-1 8H7L6 4zM7 12l-1 6M17 12l1 6M4 4h2M9 21h6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>80G tax benefits</h3><p>Donations from India are eligible for tax exemption under Section 80G.</p></article>
+            <article class="card reveal"><div class="icon icon-coral"><svg viewBox="0 0 24 24" fill="none"><path d="M3 11l18-7-7 18-2.5-7.5L3 11z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div><h3>100% to the mission</h3><p>Because our teaching force is volunteer-led, more of your gift reaches children directly.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top:0">
+        <div class="container">
+          <div class="cta-band reveal">
+            <h2>Want to give your time instead?</h2>
+            <p>The most valuable thing you can donate is your skills. Become a mentor and teach a child yourself.</p>
+            <div class="hero-actions"><a class="btn accent lg" href="volunteer.html">Enroll as a Volunteer</a></div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>© <span id="year-don"></span> VidyaSetu Foundation</p>
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand footer">
+            <a class="logo" href="index.html" aria-label="VidyaSetu Foundation home">
+              <svg class="logo-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="48" height="48" rx="12" fill="#1f7a5c"/>
+                <path d="M9 30 Q24 17 39 30" fill="none" stroke="#f4a825" stroke-width="3.5" stroke-linecap="round"/>
+                <line x1="14" y1="29" x2="14" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+                <line x1="24" y1="24" x2="24" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+                <line x1="34" y1="29" x2="34" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+                <path d="M24 12 l2.4 4.8 5.3 .8-3.8 3.7.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.8-3.7 5.3-.8z" fill="#ffffff"/>
+              </svg>
+              <span class="logo-text"><span class="site-title">VidyaSetu</span></span>
+            </a>
+            <p>A bridge to future-ready tech skills for every child. Volunteer-powered nonprofit.</p>
+            <div class="social">
+              <a href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M20.5 3.5A11.9 11.9 0 0012 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7c1.7.9 3.6 1.4 5.6 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.9 9.9 0 01-1.5-5.3C2.2 6.5 6.6 2.1 12 2.1c2.6 0 5.1 1 7 2.9a9.8 9.8 0 012.9 7c0 5.4-4.4 9.8-9.9 9.8zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
+              <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#fff"/></svg></a>
+              <a href="mailto:info@vidyasetufoundation.org" aria-label="Email"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#fff" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></a>
+            </div>
+          </div>
+          <div class="footer">
+            <h5>Explore</h5>
+            <ul><li><a href="about.html">About Us</a></li><li><a href="volunteer.html">Volunteer</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+          </div>
+          <div class="footer">
+            <h5>Support</h5>
+            <ul><li><a href="donate.html">Donate</a></li><li><a href="donate.html">Monthly Giving</a></li><li><a href="contact.html">Corporate Partnership</a></li><li><a href="contact.html">FAQs</a></li></ul>
+          </div>
+          <div class="footer">
+            <h5>Stay in the loop</h5>
+            <p style="color:rgba(255,255,255,.6)">Stories from the field, straight to your inbox.</p>
+            <form class="footer-news" data-enroll data-email="ishitamish10@gmail.com" data-endpoint="/api/subscribe" data-subject="New Newsletter Subscription — VidyaSetu" data-intro="Someone subscribed to the VidyaSetu newsletter:" style="flex-wrap:wrap"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn accent" type="submit" aria-label="Subscribe">→</button><p class="form-status" hidden role="status" style="width:100%;font-size:.82rem;margin:.4rem 0 0;color:var(--accent)"></p></form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© <span data-year></span> VidyaSetu Foundation. All rights reserved.</p>
+          <p>Made with care for children everywhere.</p>
+        </div>
       </div>
     </footer>
-
     <script src="assets/js/main.js"></script>
   </body>
 </html>

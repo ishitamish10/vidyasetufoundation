@@ -4,37 +4,179 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>About Us — VidyaSetu Foundation</title>
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+    <meta name="description" content="VidyaSetu Foundation is a volunteer-powered NGO teaching children future-ready technology skills — coding, AI and digital literacy — to bridge the digital divide." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f7a5c'/%3E%3Cpath d='M6 20 Q16 12 26 20' stroke='%23f4a825' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/styles.css">
   </head>
-  <body data-bg="assets/images/bg.jpg">
+  <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="logo" href="index.html">
-          <h1 class="site-title">VidyaSetu Foundation</h1>
+        <a class="logo" href="index.html" aria-label="VidyaSetu Foundation home">
+          <svg class="logo-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="48" height="48" rx="12" fill="#1f7a5c"/>
+            <path d="M9 30 Q24 17 39 30" fill="none" stroke="#f4a825" stroke-width="3.5" stroke-linecap="round"/>
+            <line x1="14" y1="29" x2="14" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+            <line x1="24" y1="24" x2="24" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+            <line x1="34" y1="29" x2="34" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+            <path d="M24 12 l2.4 4.8 5.3 .8-3.8 3.7.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.8-3.7 5.3-.8z" fill="#ffffff"/>
+          </svg>
+          <span class="logo-text"><span class="site-title">VidyaSetu</span><span class="tagline">A Bridge to Education</span></span>
         </a>
-        <nav class="main-nav">
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="main-nav" aria-label="Primary">
           <a href="index.html">Home</a>
+          <a href="about.html" class="is-active">About</a>
           <a href="volunteer.html">Volunteer</a>
-          <a href="donate.html">Donate Now</a>
           <a href="gallery.html">Gallery</a>
-          <a href="about.html">About Us</a>
-          <a href="contact.html">Contact Us</a>
+          <a href="contact.html">Contact</a>
+          <a href="donate.html" class="nav-cta">Donate</a>
         </nav>
       </div>
     </header>
 
-    <main class="container">
-      <h2>About Us</h2>
-      <p>VidyaSetu Foundation's mission is to bridge gaps in education by providing resources, mentorship and community-driven programs.</p>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="crumbs"><a href="index.html">Home</a> / About</p>
+          <h1 class="reveal">Building bridges to a digital future</h1>
+          <p class="reveal">We’re a volunteer-powered NGO on a mission to make sure no child is left behind as technology reshapes the world.</p>
+        </div>
+      </section>
+
+      <!-- Mission split -->
+      <section class="section">
+        <div class="container split">
+          <div class="split-copy reveal">
+            <span class="eyebrow">Our story</span>
+            <h2>From one classroom to a movement</h2>
+            <p>VidyaSetu Foundation began when a handful of software engineers started spending their weekends teaching neighbourhood children to code. The children’s curiosity was limitless — what they lacked was access.</p>
+            <p>Today that spark has grown into a network of volunteer mentors across dozens of community learning hubs, introducing children to coding, artificial intelligence and the digital skills the modern world runs on. Every session is free, and every mentor is a volunteer who simply wants to pass on what they know.</p>
+            <p>Our belief is simple: a child’s postcode should never decide whether they get to shape the future — or get shaped by it.</p>
+          </div>
+          <div class="split-media reveal">
+            <div class="frame"><img src="assets/images/photos/coding-students.jpg" alt="Volunteer mentoring students on a coding project" width="1500" height="1000" /></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mission / Vision / Values -->
+      <section class="section section--cream">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">What drives us</span>
+            <h2>Mission, vision &amp; values</h2>
+          </div>
+          <div class="grid grid-3">
+            <article class="card reveal">
+              <div class="icon icon-emerald"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div>
+              <h3>Our Mission</h3>
+              <p>To equip children in under-resourced communities with future-ready technology skills through free, volunteer-led mentorship.</p>
+            </article>
+            <article class="card reveal">
+              <div class="icon icon-saffron"><svg viewBox="0 0 24 24" fill="none"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/></svg></div>
+              <h3>Our Vision</h3>
+              <p>A world where every child — regardless of background — can dream in code and step confidently into the technology-driven future.</p>
+            </article>
+            <article class="card reveal">
+              <div class="icon icon-coral"><svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.35-9.5-8.5C.9 9.5 2 6 5 5c2-.67 3.5.5 4 1.5C9.5 5.5 11 4.33 13 5c3 1 4.1 4.5 2.5 7.5C19 16.65 12 21 12 21z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></div>
+              <h3>Our Values</h3>
+              <p>Access for all, learning by doing, mentorship over lecturing, and radical transparency in everything we do.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Impact -->
+      <section class="stats-band">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat reveal"><div class="num"><span data-count="5000" data-suffix="+">0</span></div><div class="lbl">Children reached</div></div>
+            <div class="stat reveal"><div class="num"><span data-count="600" data-suffix="+">0</span></div><div class="lbl">Active mentors</div></div>
+            <div class="stat reveal"><div class="num"><span data-count="120000" data-suffix="+">0</span></div><div class="lbl">Mentoring hours given</div></div>
+            <div class="stat reveal"><div class="num"><span data-count="8">0</span></div><div class="lbl">Cities &amp; regions</div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Values check list + illustration -->
+      <section class="section">
+        <div class="container split">
+          <div class="split-media reveal">
+            <div class="frame"><img src="assets/images/photos/mentor-portrait.jpg" alt="A VidyaSetu volunteer mentor" width="900" height="600" /></div>
+          </div>
+          <div class="split-copy reveal">
+            <span class="eyebrow">How we’re different</span>
+            <h2>Mentorship that meets children where they are</h2>
+            <ul class="check-list">
+              <li><span class="ck"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Industry-relevant curriculum</strong>Regularly refreshed to reflect the tools and trends employers actually value.</span></li>
+              <li><span class="ck"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Small groups, real projects</strong>Children learn by building things they’re proud to show their families.</span></li>
+              <li><span class="ck"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Devices &amp; connectivity provided</strong>We remove the hardware barrier so learning never stops at the door.</span></li>
+              <li><span class="ck"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><strong>Volunteers you can trust</strong>Every mentor is screened and onboarded before their first session.</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="section" style="padding-top:0">
+        <div class="container">
+          <div class="cta-band reveal">
+            <h2>Be the mentor you wish you’d had</h2>
+            <p>Join hundreds of technologists giving children the skills and confidence to shape their own futures.</p>
+            <div class="hero-actions">
+              <a class="btn accent lg" href="volunteer.html">Enroll as a Volunteer</a>
+              <a class="btn outline lg" href="contact.html">Get in Touch</a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer class="site-footer">
-      <div class="container footer-inner">
-        <p>© <span id="year-about"></span> VidyaSetu Foundation</p>
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand footer">
+            <a class="logo" href="index.html" aria-label="VidyaSetu Foundation home">
+              <svg class="logo-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="48" height="48" rx="12" fill="#1f7a5c"/>
+                <path d="M9 30 Q24 17 39 30" fill="none" stroke="#f4a825" stroke-width="3.5" stroke-linecap="round"/>
+                <line x1="14" y1="29" x2="14" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+                <line x1="24" y1="24" x2="24" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+                <line x1="34" y1="29" x2="34" y2="35" stroke="#f4a825" stroke-width="3" stroke-linecap="round"/>
+                <path d="M24 12 l2.4 4.8 5.3 .8-3.8 3.7.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.8-3.7 5.3-.8z" fill="#ffffff"/>
+              </svg>
+              <span class="logo-text"><span class="site-title">VidyaSetu</span></span>
+            </a>
+            <p>A bridge to future-ready tech skills for every child. Volunteer-powered nonprofit.</p>
+            <div class="social">
+              <a href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M20.5 3.5A11.9 11.9 0 0012 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7c1.7.9 3.6 1.4 5.6 1.4 6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.9 9.9 0 01-1.5-5.3C2.2 6.5 6.6 2.1 12 2.1c2.6 0 5.1 1 7 2.9a9.8 9.8 0 012.9 7c0 5.4-4.4 9.8-9.9 9.8zm5.4-7.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg></a>
+              <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#fff"/></svg></a>
+              <a href="mailto:info@vidyasetufoundation.org" aria-label="Email"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#fff" stroke-width="2"/><path d="M4 7l8 6 8-6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></a>
+            </div>
+          </div>
+          <div class="footer">
+            <h5>Explore</h5>
+            <ul><li><a href="about.html">About Us</a></li><li><a href="volunteer.html">Volunteer</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+          </div>
+          <div class="footer">
+            <h5>Support</h5>
+            <ul><li><a href="donate.html">Donate</a></li><li><a href="donate.html">Monthly Giving</a></li><li><a href="contact.html">Corporate Partnership</a></li><li><a href="contact.html">FAQs</a></li></ul>
+          </div>
+          <div class="footer">
+            <h5>Stay in the loop</h5>
+            <p style="color:rgba(255,255,255,.6)">Stories from the field, straight to your inbox.</p>
+            <form class="footer-news" data-enroll data-email="ishitamish10@gmail.com" data-endpoint="/api/subscribe" data-subject="New Newsletter Subscription — VidyaSetu" data-intro="Someone subscribed to the VidyaSetu newsletter:" style="flex-wrap:wrap"><input type="email" name="email" placeholder="Your email" aria-label="Email address" required><button class="btn accent" type="submit" aria-label="Subscribe">→</button><p class="form-status" hidden role="status" style="width:100%;font-size:.82rem;margin:.4rem 0 0;color:var(--accent)"></p></form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© <span data-year></span> VidyaSetu Foundation. All rights reserved.</p>
+          <p>Made with care for children everywhere.</p>
+        </div>
       </div>
     </footer>
-
     <script src="assets/js/main.js"></script>
   </body>
 </html>
